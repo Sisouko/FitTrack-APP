@@ -1,0 +1,3 @@
+useEffect(() => {
+  useProfileStore.getState().loadFromStorage();
+}, []);
