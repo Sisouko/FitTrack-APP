@@ -3,10 +3,10 @@ import { create } from 'zustand';
 export const useSessionStore = create(set => ({
   isRunning: false,
   isPaused: false,
-  distance: 0,          // meters
-  duration: 0,          // seconds
-  speed: 0,             // km/h
-  coords: [],           // array of {lat, lon}
+  distance: 0,          
+  duration: 0,          
+  speed: 0,             
+  coords: [],           
   startTime: null,
 
   startSession: () => set({ isRunning: true, isPaused: false, startTime: Date.now(), distance: 0, duration: 0, coords: [] }),
